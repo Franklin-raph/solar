@@ -1,0 +1,855 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SunRise Solar — Clean Energy Solutions</title>
+  <meta name="description" content="Professional solar panel installation for homes and businesses. Reliable, efficient, and built to last." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<nav>
+  <a class="nav-logo" href="#" onclick="showPage('home')">
+    <svg class="logo-icon" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="18" cy="18" r="7" fill="#F5A623"/>
+      <line x1="18" y1="2" x2="18" y2="7" stroke="#F5A623" stroke-width="2.5" stroke-linecap="round"/>
+      <line x1="18" y1="29" x2="18" y2="34" stroke="#F5A623" stroke-width="2.5" stroke-linecap="round"/>
+      <line x1="2" y1="18" x2="7" y2="18" stroke="#F5A623" stroke-width="2.5" stroke-linecap="round"/>
+      <line x1="29" y1="18" x2="34" y2="18" stroke="#F5A623" stroke-width="2.5" stroke-linecap="round"/>
+      <line x1="6.5" y1="6.5" x2="10" y2="10" stroke="#F5A623" stroke-width="2.5" stroke-linecap="round"/>
+      <line x1="26" y1="26" x2="29.5" y2="29.5" stroke="#F5A623" stroke-width="2.5" stroke-linecap="round"/>
+      <line x1="29.5" y1="6.5" x2="26" y2="10" stroke="#F5A623" stroke-width="2.5" stroke-linecap="round"/>
+      <line x1="10" y1="26" x2="6.5" y2="29.5" stroke="#F5A623" stroke-width="2.5" stroke-linecap="round"/>
+    </svg>
+    Sun<span>Rise</span> Solar
+  </a>
+
+  <ul class="nav-links">
+    <li><a href="#" class="nav-link active" data-page="home" onclick="showPage('home'); return false;">Home</a></li>
+    <li><a href="#" class="nav-link" data-page="about" onclick="showPage('about'); return false;">About</a></li>
+    <li><a href="#" class="nav-link" data-page="works" onclick="showPage('works'); return false;">Our Work</a></li>
+    <li><a href="#" class="nav-link" data-page="contact" onclick="showPage('contact'); return false;">Contact</a></li>
+  </ul>
+
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- Mobile menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#" onclick="showPage('home'); closeMobile(); return false;">Home</a>
+  <a href="#" onclick="showPage('about'); closeMobile(); return false;">About</a>
+  <a href="#" onclick="showPage('works'); closeMobile(); return false;">Our Work</a>
+  <a href="#" onclick="showPage('contact'); closeMobile(); return false;">Contact</a>
+</div>
+
+
+<!-- ============================================================ -->
+<!--  HOME PAGE                                                    -->
+<!-- ============================================================ -->
+<div id="page-home" class="page active page-content">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-text">
+      <p class="hero-eyebrow">Clean Energy Experts</p>
+      <h1>Power Your World<br>With the <em>Sun</em></h1>
+      <p class="hero-sub">Professional solar panel installation for homes and businesses. We design, supply, and install systems built to generate savings for decades.</p>
+      <div class="hero-cta">
+        <a class="btn-primary" href="#" onclick="showPage('contact'); return false;">Get a Free Quote</a>
+        <a class="btn-outline" href="#" onclick="showPage('works'); return false;">View Our Work</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <div class="stat-num">500+</div>
+          <div class="stat-label">Installations</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">12yr</div>
+          <div class="stat-label">Experience</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">98%</div>
+          <div class="stat-label">Client Satisfaction</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="sun-container">
+        <!-- Outer slow rays -->
+        <svg class="sun-rays-slow" viewBox="0 0 420 420" style="position:absolute;inset:0;width:100%;height:100%;">
+          <defs>
+            <linearGradient id="rayGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" style="stop-color:#F5A623;stop-opacity:0.6"/>
+              <stop offset="100%" style="stop-color:#F5A623;stop-opacity:0"/>
+            </linearGradient>
+          </defs>
+          <g transform="translate(210,210)">
+            <rect x="-3" y="-205" width="6" height="80" rx="3" fill="url(#rayGrad)" opacity="0.5"/>
+            <rect x="-3" y="-205" width="6" height="80" rx="3" fill="url(#rayGrad)" opacity="0.5" transform="rotate(30)"/>
+            <rect x="-3" y="-205" width="6" height="80" rx="3" fill="url(#rayGrad)" opacity="0.5" transform="rotate(60)"/>
+            <rect x="-3" y="-205" width="6" height="80" rx="3" fill="url(#rayGrad)" opacity="0.5" transform="rotate(90)"/>
+            <rect x="-3" y="-205" width="6" height="80" rx="3" fill="url(#rayGrad)" opacity="0.5" transform="rotate(120)"/>
+            <rect x="-3" y="-205" width="6" height="80" rx="3" fill="url(#rayGrad)" opacity="0.5" transform="rotate(150)"/>
+            <rect x="-3" y="-205" width="6" height="80" rx="3" fill="url(#rayGrad)" opacity="0.5" transform="rotate(180)"/>
+            <rect x="-3" y="-205" width="6" height="80" rx="3" fill="url(#rayGrad)" opacity="0.5" transform="rotate(210)"/>
+            <rect x="-3" y="-205" width="6" height="80" rx="3" fill="url(#rayGrad)" opacity="0.5" transform="rotate(240)"/>
+            <rect x="-3" y="-205" width="6" height="80" rx="3" fill="url(#rayGrad)" opacity="0.5" transform="rotate(270)"/>
+            <rect x="-3" y="-205" width="6" height="80" rx="3" fill="url(#rayGrad)" opacity="0.5" transform="rotate(300)"/>
+            <rect x="-3" y="-205" width="6" height="80" rx="3" fill="url(#rayGrad)" opacity="0.5" transform="rotate(330)"/>
+          </g>
+        </svg>
+
+        <!-- Inner fast rays -->
+        <svg class="sun-rays" viewBox="0 0 420 420" style="position:absolute;inset:0;width:100%;height:100%;">
+          <g transform="translate(210,210)">
+            <rect x="-2" y="-155" width="4" height="55" rx="2" fill="#F5A623" opacity="0.7"/>
+            <rect x="-2" y="-155" width="4" height="55" rx="2" fill="#F5A623" opacity="0.7" transform="rotate(45)"/>
+            <rect x="-2" y="-155" width="4" height="55" rx="2" fill="#F5A623" opacity="0.7" transform="rotate(90)"/>
+            <rect x="-2" y="-155" width="4" height="55" rx="2" fill="#F5A623" opacity="0.7" transform="rotate(135)"/>
+            <rect x="-2" y="-155" width="4" height="55" rx="2" fill="#F5A623" opacity="0.7" transform="rotate(180)"/>
+            <rect x="-2" y="-155" width="4" height="55" rx="2" fill="#F5A623" opacity="0.7" transform="rotate(225)"/>
+            <rect x="-2" y="-155" width="4" height="55" rx="2" fill="#F5A623" opacity="0.7" transform="rotate(270)"/>
+            <rect x="-2" y="-155" width="4" height="55" rx="2" fill="#F5A623" opacity="0.7" transform="rotate(315)"/>
+          </g>
+        </svg>
+        <!-- Core -->
+        <div class="sun-core"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="section section-dark">
+    <p class="section-label">What We Do</p>
+    <h2 class="section-title" style="color:var(--white)">End-to-End Solar Solutions</h2>
+    <p class="section-sub">From site assessment to final sign-off, we handle every step of your solar journey.</p>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/>
+          </svg>
+        </div>
+        <h3>Residential Solar</h3>
+        <p>Rooftop systems tailored to your home's energy needs and roof profile, maximising daily generation.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+            <polyline points="9 22 9 12 15 12 15 22"/>
+          </svg>
+        </div>
+        <h3>Commercial Solar</h3>
+        <p>Scalable installations for offices, warehouses, and retail spaces — reduce your operating costs significantly.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+          </svg>
+        </div>
+        <h3>Battery Storage</h3>
+        <p>Store surplus energy and power through the night or cloudy days with modern lithium battery systems.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="3"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/>
+          </svg>
+        </div>
+        <h3>Site Assessment</h3>
+        <p>Full irradiance and structural survey to design a system that performs optimally for your specific location.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+          </svg>
+        </div>
+        <h3>Monitoring & Maintenance</h3>
+        <p>Remote performance monitoring with scheduled maintenance visits to keep your system at peak output.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/>
+          </svg>
+        </div>
+        <h3>After-Sales Support</h3>
+        <p>Dedicated helpline and 10-year workmanship warranty — we stand behind every installation we complete.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose -->
+  <section class="section">
+    <div class="why-grid">
+      <div>
+        <p class="section-label">Why SunRise</p>
+        <h2 class="section-title">Built on Trust,<br>Backed by Results</h2>
+        <p class="section-sub">We've been turning sunlight into savings for over a decade, with a reputation built entirely on word-of-mouth and repeat business.</p>
+        <div class="why-list">
+          <div class="why-item">
+            <div class="why-num">01</div>
+            <div>
+              <h4>MCS-Certified Installers</h4>
+              <p>All our engineers hold MCS certification, meaning your installation qualifies for government incentives and export tariffs.</p>
+            </div>
+          </div>
+          <div class="why-item">
+            <div class="why-num">02</div>
+            <div>
+              <h4>Transparent Pricing</h4>
+              <p>No hidden fees. We provide a detailed written quotation before any work begins — and we stick to it.</p>
+            </div>
+          </div>
+          <div class="why-item">
+            <div class="why-num">03</div>
+            <div>
+              <h4>Premium Equipment Only</h4>
+              <p>We exclusively fit Tier-1 panels and inverters from manufacturers with proven 25-year performance warranties.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="why-visual">
+        <div class="why-visual-inner">
+          <div class="big-number">£2,800</div>
+          <div class="big-label">Average Annual Saving Per Home</div>
+          <div class="divider-line"></div>
+          <p class="testimonial-quote">"SunRise cut our electricity bill by 70% in the first year. The installation was clean, fast, and the team was excellent."</p>
+          <p class="testimonial-author">— Sarah M., Residential Client</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <div class="cta-banner">
+    <h2>Ready to start generating your own clean energy?</h2>
+    <a class="btn-dark" href="#" onclick="showPage('contact'); return false;">Get Your Free Quote Today</a>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="nav-logo" style="font-size:1.2rem">
+          <svg class="logo-icon" viewBox="0 0 36 36" fill="none">
+            <circle cx="18" cy="18" r="7" fill="#F5A623"/>
+            <line x1="18" y1="2" x2="18" y2="7" stroke="#F5A623" stroke-width="2.5" stroke-linecap="round"/>
+            <line x1="18" y1="29" x2="18" y2="34" stroke="#F5A623" stroke-width="2.5" stroke-linecap="round"/>
+            <line x1="2" y1="18" x2="7" y2="18" stroke="#F5A623" stroke-width="2.5" stroke-linecap="round"/>
+            <line x1="29" y1="18" x2="34" y2="18" stroke="#F5A623" stroke-width="2.5" stroke-linecap="round"/>
+          </svg>
+          Sun<span style="color:var(--gold)">Rise</span> Solar
+        </div>
+        <p>Professional solar installation for a cleaner, more affordable future.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="#" onclick="showPage('home'); return false;">Home</a></li>
+          <li><a href="#" onclick="showPage('about'); return false;">About Us</a></li>
+          <li><a href="#" onclick="showPage('works'); return false;">Our Work</a></li>
+          <li><a href="#" onclick="showPage('contact'); return false;">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#">Residential Solar</a></li>
+          <li><a href="#">Commercial Solar</a></li>
+          <li><a href="#">Battery Storage</a></li>
+          <li><a href="#">Maintenance</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 SunRise Solar Ltd. All rights reserved.</p>
+    </div>
+  </footer>
+</div>
+
+
+<!-- ============================================================ -->
+<!--  ABOUT PAGE                                                   -->
+<!-- ============================================================ -->
+<div id="page-about" class="page page-content">
+
+  <div class="about-hero">
+    <p class="section-label">Our Story</p>
+    <h1>Lighting Up Homes Since <em>2013</em></h1>
+    <p>We started with a single van and a belief that clean energy should be accessible to everyone. Today, we're one of the region's most trusted solar installers — and that belief hasn't changed.</p>
+  </div>
+
+  <!-- Story section -->
+  <div class="about-story">
+    <div class="about-story-text">
+      <p class="section-label">Who We Are</p>
+      <h2 class="section-title">More Than an<br>Installation Company</h2>
+      <p>SunRise Solar was founded in 2013 by a team of engineers who believed the transition to renewable energy shouldn't require a second mortgage or a degree in electrical engineering. We wanted the process to be straightforward, honest, and built around the customer.</p>
+      <p>Over twelve years, we've completed more than 500 installations across the region — from three-bedroom semis to 50,000 sq ft commercial rooftops. Every project, regardless of size, gets the same level of attention and care.</p>
+      <p>We're fully MCS-certified, NICEIC-approved, and members of the Renewable Energy Consumer Code — so you can trust us to do the job right, first time.</p>
+    </div>
+    <div class="about-img-block">
+      <div class="about-img-placeholder">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/>
+        </svg>
+        Your Project Photo Here
+      </div>
+      <div class="about-badge">
+        <strong>12+</strong> Years<br>Experience
+      </div>
+    </div>
+  </div>
+
+  <!-- Values -->
+  <section class="values-section section-alt" style="padding:90px 5%">
+    <p class="section-label">What Drives Us</p>
+    <h2 class="section-title" style="margin-bottom:48px">Our Core Values</h2>
+    <div class="values-grid">
+      <div class="value-card">
+        <h4>Integrity First</h4>
+        <p>We only recommend what you actually need. No upselling, no inflated quotes — just honest advice based on your real energy usage.</p>
+      </div>
+      <div class="value-card">
+        <h4>Quality Without Compromise</h4>
+        <p>Every component we install meets or exceeds industry standards. We'd rather spend more on materials than have you call us back in two years.</p>
+      </div>
+      <div class="value-card">
+        <h4>Built to Last</h4>
+        <p>Our 10-year workmanship warranty isn't marketing — it's a commitment. We design systems to perform reliably for 25+ years.</p>
+      </div>
+      <div class="value-card">
+        <h4>Customer First</h4>
+        <p>From first enquiry to annual checkup, you'll deal with the same friendly team. We're small enough to care, experienced enough to deliver.</p>
+      </div>
+      <div class="value-card">
+        <h4>Sustainability</h4>
+        <p>We offset our installation vehicles' emissions and recycle all packaging and panel waste responsibly at the end of a system's life.</p>
+      </div>
+      <div class="value-card">
+        <h4>Continuous Learning</h4>
+        <p>Solar technology evolves fast. Our engineers attend regular training to stay current with the latest panel efficiency and storage advances.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Team -->
+  <section class="team-section">
+    <p class="section-label">The Team</p>
+    <h2 class="section-title" style="margin-bottom:40px">The People Behind Every Panel</h2>
+    <div class="team-grid">
+      <div class="team-card">
+        <div class="team-avatar">JK</div>
+        <h3>James Kimani</h3>
+        <p class="role">Founder & Lead Engineer</p>
+      </div>
+      <div class="team-card">
+        <div class="team-avatar">AM</div>
+        <h3>Amara Mitchell</h3>
+        <p class="role">Project Manager</p>
+      </div>
+      <div class="team-card">
+        <div class="team-avatar">TO</div>
+        <h3>Tom Okafor</h3>
+        <p class="role">Senior Installer</p>
+      </div>
+      <div class="team-card">
+        <div class="team-avatar">LC</div>
+        <h3>Lisa Chen</h3>
+        <p class="role">Customer Liaison</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <div class="cta-banner">
+    <h2>Want to see what we can do for your property?</h2>
+    <a class="btn-dark" href="#" onclick="showPage('works'); return false;">Browse Our Projects</a>
+  </div>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="nav-logo" style="font-size:1.2rem">
+          <svg class="logo-icon" viewBox="0 0 36 36" fill="none">
+            <circle cx="18" cy="18" r="7" fill="#F5A623"/>
+            <line x1="18" y1="2" x2="18" y2="7" stroke="#F5A623" stroke-width="2.5" stroke-linecap="round"/>
+            <line x1="18" y1="29" x2="18" y2="34" stroke="#F5A623" stroke-width="2.5" stroke-linecap="round"/>
+            <line x1="2" y1="18" x2="7" y2="18" stroke="#F5A623" stroke-width="2.5" stroke-linecap="round"/>
+            <line x1="29" y1="18" x2="34" y2="18" stroke="#F5A623" stroke-width="2.5" stroke-linecap="round"/>
+          </svg>
+          Sun<span style="color:var(--gold)">Rise</span> Solar
+        </div>
+        <p>Professional solar installation for a cleaner, more affordable future.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="#" onclick="showPage('home'); return false;">Home</a></li>
+          <li><a href="#" onclick="showPage('about'); return false;">About Us</a></li>
+          <li><a href="#" onclick="showPage('works'); return false;">Our Work</a></li>
+          <li><a href="#" onclick="showPage('contact'); return false;">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2025 SunRise Solar Ltd. All rights reserved.</p></div>
+  </footer>
+</div>
+
+
+<!-- ============================================================ -->
+<!--  WORKS PAGE                                                   -->
+<!-- ============================================================ -->
+<div id="page-works" class="page page-content">
+
+  <div class="works-hero">
+    <p class="section-label" style="justify-content:center;display:flex;gap:10px">
+      Portfolio
+    </p>
+    <h1>Projects We're <em>Proud Of</em></h1>
+    <p>Every installation is different. Here's a selection of residential and commercial projects that show the range of what we do.</p>
+  </div>
+
+  <div class="works-filter">
+    <button class="filter-btn active" onclick="filterWorks('all', this)">All Projects</button>
+    <button class="filter-btn" onclick="filterWorks('residential', this)">Residential</button>
+    <button class="filter-btn" onclick="filterWorks('commercial', this)">Commercial</button>
+    <button class="filter-btn" onclick="filterWorks('battery', this)">Battery Storage</button>
+  </div>
+
+  <div class="works-grid" id="worksGrid">
+
+    <div class="work-card" data-category="residential">
+      <div class="work-img">
+        <div class="work-tag">Residential</div>
+        <div class="work-img-inner">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+          </svg>
+          Project Photo
+        </div>
+      </div>
+      <div class="work-info">
+        <h3>Detached Family Home — Surrey</h3>
+        <p>12-panel, 4.2 kWp system on a south-facing pitched roof. Integrated with an EV charger and smart home energy monitor.</p>
+        <div class="work-meta">
+          <div class="meta-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+            4.2 kWp
+          </div>
+          <div class="meta-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+            1 Day Install
+          </div>
+          <div class="meta-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            10yr Warranty
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="work-card" data-category="commercial">
+      <div class="work-img">
+        <div class="work-tag">Commercial</div>
+        <div class="work-img-inner">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="3" width="20" height="14" rx="2"/>
+          </svg>
+          Project Photo
+        </div>
+      </div>
+      <div class="work-info">
+        <h3>Logistics Warehouse — Kent</h3>
+        <p>250-panel flat-roof installation generating 87.5 kWp. Covers 60% of the facility's daytime energy demand, saving £38,000/yr.</p>
+        <div class="work-meta">
+          <div class="meta-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+            87.5 kWp
+          </div>
+          <div class="meta-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+            4 Day Install
+          </div>
+          <div class="meta-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            10yr Warranty
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="work-card" data-category="residential battery">
+      <div class="work-img">
+        <div class="work-tag">Battery Storage</div>
+        <div class="work-img-inner">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+          </svg>
+          Project Photo
+        </div>
+      </div>
+      <div class="work-info">
+        <h3>Solar + Storage Retrofit — Hampshire</h3>
+        <p>Retrofit of a 10 kWh Pylontech battery bank to an existing 6 kWp array. House now runs off-grid for 80% of the year.</p>
+        <div class="work-meta">
+          <div class="meta-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+            10 kWh Storage
+          </div>
+          <div class="meta-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+            1 Day Install
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="work-card" data-category="commercial">
+      <div class="work-img">
+        <div class="work-tag">Commercial</div>
+        <div class="work-img-inner">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="3" width="20" height="14" rx="2"/>
+          </svg>
+          Project Photo
+        </div>
+      </div>
+      <div class="work-info">
+        <h3>Office Complex — Bristol</h3>
+        <p>48-panel canopy installation over car park — dual-purpose shading and generation. 16.8 kWp output powering the building's common areas.</p>
+        <div class="work-meta">
+          <div class="meta-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+            16.8 kWp
+          </div>
+          <div class="meta-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+            2 Day Install
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="work-card" data-category="residential">
+      <div class="work-img">
+        <div class="work-tag">Residential</div>
+        <div class="work-img-inner">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+          </svg>
+          Project Photo
+        </div>
+      </div>
+      <div class="work-info">
+        <h3>New-Build Estate — Oxfordshire</h3>
+        <p>20 new-build homes fitted simultaneously with matching 3.5 kWp systems. Coordinated with the developer to complete pre-handover.</p>
+        <div class="work-meta">
+          <div class="meta-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+            3.5 kWp × 20
+          </div>
+          <div class="meta-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+            5 Day Install
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="work-card" data-category="battery commercial">
+      <div class="work-img">
+        <div class="work-tag">Battery Storage</div>
+        <div class="work-img-inner">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+          </svg>
+          Project Photo
+        </div>
+      </div>
+      <div class="work-info">
+        <h3>Farm Energy Resilience — Devon</h3>
+        <p>100 kWp ground-mount array paired with 120 kWh industrial battery stack. Eliminated grid dependency for daily operations entirely.</p>
+        <div class="work-meta">
+          <div class="meta-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+            100 kWp + 120 kWh
+          </div>
+          <div class="meta-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+            7 Day Install
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- CTA -->
+  <div class="cta-banner">
+    <h2>Have a project in mind? Let's talk about your energy goals.</h2>
+    <a class="btn-dark" href="#" onclick="showPage('contact'); return false;">Get a Free Quote</a>
+  </div>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="nav-logo" style="font-size:1.2rem">
+          <svg class="logo-icon" viewBox="0 0 36 36" fill="none">
+            <circle cx="18" cy="18" r="7" fill="#F5A623"/>
+            <line x1="18" y1="2" x2="18" y2="7" stroke="#F5A623" stroke-width="2.5" stroke-linecap="round"/>
+            <line x1="18" y1="29" x2="18" y2="34" stroke="#F5A623" stroke-width="2.5" stroke-linecap="round"/>
+            <line x1="2" y1="18" x2="7" y2="18" stroke="#F5A623" stroke-width="2.5" stroke-linecap="round"/>
+            <line x1="29" y1="18" x2="34" y2="18" stroke="#F5A623" stroke-width="2.5" stroke-linecap="round"/>
+          </svg>
+          Sun<span style="color:var(--gold)">Rise</span> Solar
+        </div>
+        <p>Professional solar installation for a cleaner, more affordable future.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="#" onclick="showPage('home'); return false;">Home</a></li>
+          <li><a href="#" onclick="showPage('about'); return false;">About Us</a></li>
+          <li><a href="#" onclick="showPage('works'); return false;">Our Work</a></li>
+          <li><a href="#" onclick="showPage('contact'); return false;">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2025 SunRise Solar Ltd. All rights reserved.</p></div>
+  </footer>
+</div>
+
+
+<!-- ============================================================ -->
+<!--  CONTACT PAGE                                                 -->
+<!-- ============================================================ -->
+<div id="page-contact" class="page page-content">
+
+  <div class="contact-hero">
+    <p class="section-label" style="justify-content:center;display:flex;gap:10px">Get In Touch</p>
+    <h1>We'd Love to <em>Hear From You</em></h1>
+    <p>Whether you have a question, want a quote, or just want to talk through options — reach out using any of the details below.</p>
+  </div>
+
+  <section class="contact-section">
+    <div class="contact-grid">
+
+      <div class="contact-card">
+        <div class="contact-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.16h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+        </div>
+        <h3>Phone</h3>
+        <div class="contact-value">+44 (0)1234 567 890</div>
+        <div class="contact-sub">Mon – Fri, 8am – 6pm</div>
+        <a class="contact-link" href="tel:+441234567890">Call Us Now →</a>
+      </div>
+
+      <div class="contact-card">
+        <div class="contact-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+            <polyline points="22,6 12,13 2,6"/>
+          </svg>
+        </div>
+        <h3>Email</h3>
+        <div class="contact-value">hello@sunrisesolar.co.uk</div>
+        <div class="contact-sub">We reply within 24 hours</div>
+        <a class="contact-link" href="mailto:hello@sunrisesolar.co.uk">Send an Email →</a>
+      </div>
+
+      <div class="contact-card">
+        <div class="contact-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+            <circle cx="12" cy="10" r="3"/>
+          </svg>
+        </div>
+        <h3>Office Address</h3>
+        <div class="contact-value">14 Solar House, Greenfield Rd</div>
+        <div class="contact-sub">Guildford, Surrey, GU1 4AX</div>
+        <a class="contact-link" href="https://maps.google.com" target="_blank" rel="noopener">Get Directions →</a>
+      </div>
+
+      <div class="contact-card">
+        <div class="contact-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"/>
+            <path d="M12 8v4l3 3"/>
+          </svg>
+        </div>
+        <h3>Opening Hours</h3>
+        <div class="contact-value">Mon – Fri: 8am – 6pm</div>
+        <div class="contact-sub">Saturday: 9am – 2pm · Sunday: Closed</div>
+      </div>
+
+      <div class="contact-card">
+        <div class="contact-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/>
+          </svg>
+        </div>
+        <h3>WhatsApp</h3>
+        <div class="contact-value">+44 (0)7700 900 123</div>
+        <div class="contact-sub">Quick questions welcome</div>
+        <a class="contact-link" href="https://wa.me/447700900123" target="_blank" rel="noopener">Message on WhatsApp →</a>
+      </div>
+
+      <div class="contact-card">
+        <div class="contact-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+          </svg>
+        </div>
+        <h3>Emergency Line</h3>
+        <div class="contact-value">+44 (0)1234 999 888</div>
+        <div class="contact-sub">For existing customers only</div>
+        <a class="contact-link" href="tel:+441234999888">Call Emergency Line →</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Map placeholder -->
+  <div class="map-section">
+    <div class="map-placeholder">
+      <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5">
+        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+        <circle cx="12" cy="10" r="3"/>
+      </svg>
+      Map — 14 Solar House, Greenfield Rd, Guildford, GU1 4AX
+    </div>
+  </div>
+
+  <!-- Social links -->
+  <div class="social-section">
+    <h3>Follow Us</h3>
+    <div class="social-links">
+      <a class="social-link" href="#" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+        </svg>
+        Facebook
+      </a>
+      <a class="social-link" href="#" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+          <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+          <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+        </svg>
+        Instagram
+      </a>
+      <a class="social-link" href="#" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+          <rect x="2" y="9" width="4" height="12"/>
+          <circle cx="4" cy="4" r="2"/>
+        </svg>
+        LinkedIn
+      </a>
+      <a class="social-link" href="#" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.97C18.88 4 12 4 12 4s-6.88 0-8.59.45A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.4a2.78 2.78 0 0 0 1.95-1.97A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/>
+          <polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/>
+        </svg>
+        YouTube
+      </a>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="nav-logo" style="font-size:1.2rem">
+          <svg class="logo-icon" viewBox="0 0 36 36" fill="none">
+            <circle cx="18" cy="18" r="7" fill="#F5A623"/>
+            <line x1="18" y1="2" x2="18" y2="7" stroke="#F5A623" stroke-width="2.5" stroke-linecap="round"/>
+            <line x1="18" y1="29" x2="18" y2="34" stroke="#F5A623" stroke-width="2.5" stroke-linecap="round"/>
+            <line x1="2" y1="18" x2="7" y2="18" stroke="#F5A623" stroke-width="2.5" stroke-linecap="round"/>
+            <line x1="29" y1="18" x2="34" y2="18" stroke="#F5A623" stroke-width="2.5" stroke-linecap="round"/>
+          </svg>
+          Sun<span style="color:var(--gold)">Rise</span> Solar
+        </div>
+        <p>Professional solar installation for a cleaner, more affordable future.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="#" onclick="showPage('home'); return false;">Home</a></li>
+          <li><a href="#" onclick="showPage('about'); return false;">About Us</a></li>
+          <li><a href="#" onclick="showPage('works'); return false;">Our Work</a></li>
+          <li><a href="#" onclick="showPage('contact'); return false;">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2025 SunRise Solar Ltd. All rights reserved.</p></div>
+  </footer>
+</div>
+
+
+<!-- ===== JAVASCRIPT ===== -->
+<script>
+  // ---- Page routing ----
+  function showPage(name) {
+    document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+    document.getElementById('page-' + name).classList.add('active');
+    document.querySelectorAll('.nav-link').forEach(a => {
+      a.classList.toggle('active', a.dataset.page === name);
+    });
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  // ---- Hamburger ----
+  const hamburger = document.getElementById('hamburger');
+  const mobileMenu = document.getElementById('mobileMenu');
+  hamburger.addEventListener('click', () => {
+    hamburger.classList.toggle('open');
+    mobileMenu.classList.toggle('open');
+  });
+
+  function closeMobile() {
+    hamburger.classList.remove('open');
+    mobileMenu.classList.remove('open');
+  }
+
+  // ---- Works filter ----
+  function filterWorks(category, btn) {
+    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+
+    document.querySelectorAll('.work-card').forEach(card => {
+      if (category === 'all') {
+        card.style.display = '';
+      } else {
+        const cats = card.dataset.category || '';
+        card.style.display = cats.includes(category) ? '' : 'none';
+      }
+    });
+  }
+
+  // ---- Scroll-based nav shadow ----
+  window.addEventListener('scroll', () => {
+    document.querySelector('nav').style.boxShadow =
+      window.scrollY > 10
+        ? '0 2px 30px rgba(0,0,0,0.45)'
+        : '0 2px 20px rgba(0,0,0,0.3)';
+  });
+</script>
+
+</body>
+</html>
