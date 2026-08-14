@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Work — SunRise Solar</title>
+  <meta name="description" content="A selection of residential and commercial solar and battery storage projects completed by SunRise Solar." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css" />
+
+  <!-- ===== Image lightbox styles (move to /styles.css if preferred) ===== -->
+  <style>
+    /* Make project images look clickable */
+    .work-img-inner img {
+      cursor: pointer;
+    }
+
+    /* Lightbox overlay */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 5%;
+      background: rgba(0, 0, 0, 0.85);
+      z-index: 2000;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.25s ease, visibility 0.25s ease;
+    }
+    .lightbox.open {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    /* Enlarged image */
+    .lightbox-img {
+      max-width: 90vw;
+      max-height: 85vh;
+      object-fit: contain;
+      border-radius: 8px;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
+    }
+
+    /* Close button */
+    .lightbox-close {
+      position: absolute;
+      top: 24px;
+      right: 32px;
+      background: none;
+      border: none;
+      color: #fff;
+      font-size: 2.5rem;
+      line-height: 1;
+      cursor: pointer;
+      transition: color 0.2s ease;
+    }
+    .lightbox-close:hover {
+      color: var(--gold, #F5A623);
+    }
+  </style>
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<nav>
+  <a class="nav-logo" href="index.html">
+    <svg class="logo-icon" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="18" cy="18" r="7" fill="#F5A623"/>
+      <line x1="18" y1="2" x2="18" y2="7" stroke="#F5A623" stroke-width="2.5" stroke-linecap="round"/>
+      <line x1="18" y1="29" x2="18" y2="34" stroke="#F5A623" stroke-width="2.5" stroke-linecap="round"/>
+      <line x1="2" y1="18" x2="7" y2="18" stroke="#F5A623" stroke-width="2.5" stroke-linecap="round"/>
+      <line x1="29" y1="18" x2="34" y2="18" stroke="#F5A623" stroke-width="2.5" stroke-linecap="round"/>
+      <line x1="6.5" y1="6.5" x2="10" y2="10" stroke="#F5A623" stroke-width="2.5" stroke-linecap="round"/>
+      <line x1="26" y1="26" x2="29.5" y2="29.5" stroke="#F5A623" stroke-width="2.5" stroke-linecap="round"/>
+      <line x1="29.5" y1="6.5" x2="26" y2="10" stroke="#F5A623" stroke-width="2.5" stroke-linecap="round"/>
+      <line x1="10" y1="26" x2="6.5" y2="29.5" stroke="#F5A623" stroke-width="2.5" stroke-linecap="round"/>
+    </svg>
+    Sun<span>Rise</span> Solar
+  </a>
+
+  <ul class="nav-links">
+    <li><a href="index.html" class="nav-link" data-page="home">Home</a></li>
+    <li><a href="about.html" class="nav-link" data-page="about">About</a></li>
+    <li><a href="works.html" class="nav-link active" data-page="works">Our Work</a></li>
+    <li><a href="contact.html" class="nav-link" data-page="contact">Contact</a></li>
+  </ul>
+
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- Mobile menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="works.html">Our Work</a>
+  <a href="contact.html">Contact</a>
+</div>
+
+
+<!-- ============================================================ -->
+<!--  WORKS PAGE                                                   -->
+<!-- ============================================================ -->
+<div class="page-content">
+
+  <div class="works-hero">
+    <p class="section-label" style="justify-content:center;display:flex;gap:10px">
+      Portfolio
+    </p>
+    <h1>Projects We're <em>Proud Of</em></h1>
+    <p>Every installation is different. Here's a selection of residential and commercial projects that show the range of what we do.</p>
+  </div>
+
+  <div class="works-filter">
+    <button class="filter-btn active" onclick="filterWorks('all', this)">All Projects</button>
+    <button class="filter-btn" onclick="filterWorks('residential', this)">Residential</button>
+    <button class="filter-btn" onclick="filterWorks('commercial', this)">Commercial</button>
+    <button class="filter-btn" onclick="filterWorks('battery', this)">Battery Storage</button>
+  </div>
+
+  <div class="works-grid" id="worksGrid">
+
+    <div class="work-card" data-category="residential">
+      <div class="work-img">
+        <div class="work-tag">Residential</div>
+        <div class="work-img-inner">
+          <img src="/media/1.jpeg" alt="" srcset="">
+        </div>
+      </div>
+      <div class="work-info">
+        <h3>Detached Family Home — Surrey</h3>
+        <p>12-panel, 4.2 kWp system on a south-facing pitched roof. Integrated with an EV charger and smart home energy monitor.</p>
+        <div class="work-meta">
+          <div class="meta-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+            4.2 kWp
+          </div>
+          <div class="meta-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+            1 Day Install
+          </div>
+          <div class="meta-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            10yr Warranty
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="work-card" data-category="commercial">
+      <div class="work-img">
+        <div class="work-tag">Commercial</div>
+        <div class="work-img-inner">
+          <img src="/media/2.jpeg" alt="" srcset="">
+        </div>
+      </div>
+      <div class="work-info">
+        <h3>Logistics Warehouse — Kent</h3>
+        <p>250-panel flat-roof installation generating 87.5 kWp. Covers 60% of the facility's daytime energy demand, saving £38,000/yr.</p>
+        <div class="work-meta">
+          <div class="meta-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+            87.5 kWp
+          </div>
+          <div class="meta-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+            4 Day Install
+          </div>
+          <div class="meta-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            10yr Warranty
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="work-card" data-category="residential battery">
+      <div class="work-img">
+        <div class="work-tag">Battery Storage</div>
+        <div class="work-img-inner">
+          <img src="/media/3.jpeg" alt="" srcset="">
+        </div>
+      </div>
+      <div class="work-info">
+        <h3>Solar + Storage Retrofit — Hampshire</h3>
+        <p>Retrofit of a 10 kWh Pylontech battery bank to an existing 6 kWp array. House now runs off-grid for 80% of the year.</p>
+        <div class="work-meta">
+          <div class="meta-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+            10 kWh Storage
+          </div>
+          <div class="meta-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+            1 Day Install
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="work-card" data-category="commercial">
+      <div class="work-img">
+        <div class="work-tag">Commercial</div>
+        <div class="work-img-inner">
+          <img src="/media/4.jpeg" alt="" srcset="">
+        </div>
+      </div>
+      <div class="work-info">
+        <h3>Office Complex — Bristol</h3>
+        <p>48-panel canopy installation over car park — dual-purpose shading and generation. 16.8 kWp output powering the building's common areas.</p>
+        <div class="work-meta">
+          <div class="meta-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+            16.8 kWp
+          </div>
+          <div class="meta-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+            2 Day Install
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="work-card" data-category="residential">
+      <div class="work-img">
+        <div class="work-tag">Residential</div>
+        <div class="work-img-inner">
+          <img src="/media/5.jpeg" alt="" srcset="">
+        </div>
+      </div>
+      <div class="work-info">
+        <h3>New-Build Estate — Oxfordshire</h3>
+        <p>20 new-build homes fitted simultaneously with matching 3.5 kWp systems. Coordinated with the developer to complete pre-handover.</p>
+        <div class="work-meta">
+          <div class="meta-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+            3.5 kWp × 20
+          </div>
+          <div class="meta-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+            5 Day Install
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="work-card" data-category="battery commercial">
+      <div class="work-img">
+        <div class="work-tag">Battery Storage</div>
+        <div class="work-img-inner">
+          <img src="/media/6.jpeg" alt="" srcset="">
+        </div>
+      </div>
+      <div class="work-info">
+        <h3>Farm Energy Resilience — Devon</h3>
+        <p>100 kWp ground-mount array paired with 120 kWh industrial battery stack. Eliminated grid dependency for daily operations entirely.</p>
+        <div class="work-meta">
+          <div class="meta-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+            100 kWp + 120 kWh
+          </div>
+          <div class="meta-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+            7 Day Install
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- CTA -->
+  <div class="cta-banner">
+    <h2>Have a project in mind? Let's talk about your energy goals.</h2>
+    <a class="btn-dark" href="contact.html">Get a Free Quote</a>
+  </div>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="nav-logo" style="font-size:1.2rem">
+          <svg class="logo-icon" viewBox="0 0 36 36" fill="none">
+            <circle cx="18" cy="18" r="7" fill="#F5A623"/>
+            <line x1="18" y1="2" x2="18" y2="7" stroke="#F5A623" stroke-width="2.5" stroke-linecap="round"/>
+            <line x1="18" y1="29" x2="18" y2="34" stroke="#F5A623" stroke-width="2.5" stroke-linecap="round"/>
+            <line x1="2" y1="18" x2="7" y2="18" stroke="#F5A623" stroke-width="2.5" stroke-linecap="round"/>
+            <line x1="29" y1="18" x2="34" y2="18" stroke="#F5A623" stroke-width="2.5" stroke-linecap="round"/>
+          </svg>
+          Sun<span style="color:var(--gold)">Rise</span> Solar
+        </div>
+        <p>Professional solar installation for a cleaner, more affordable future.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="works.html">Our Work</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2025 SunRise Solar Ltd. All rights reserved.</p></div>
+  </footer>
+</div>
+
+
+<!-- ===== Image lightbox modal ===== -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Project image">
+  <button class="lightbox-close" id="lightboxClose" aria-label="Close">&times;</button>
+  <img class="lightbox-img" id="lightboxImg" src="" alt="" />
+</div>
+
+
+<!-- ===== JAVASCRIPT ===== -->
+<script>
+  // ---- Hamburger ----
+  const hamburger = document.getElementById('hamburger');
+  const mobileMenu = document.getElementById('mobileMenu');
+  hamburger.addEventListener('click', () => {
+    hamburger.classList.toggle('open');
+    mobileMenu.classList.toggle('open');
+  });
+
+  // ---- Works filter ----
+  function filterWorks(category, btn) {
+    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+
+    document.querySelectorAll('.work-card').forEach(card => {
+      if (category === 'all') {
+        card.style.display = '';
+      } else {
+        const cats = card.dataset.category || '';
+        card.style.display = cats.includes(category) ? '' : 'none';
+      }
+    });
+  }
+
+  // ---- Image lightbox ----
+  const lightbox = document.getElementById('lightbox');
+  const lightboxImg = document.getElementById('lightboxImg');
+  const lightboxClose = document.getElementById('lightboxClose');
+
+  // Open when a project image is clicked
+  document.querySelectorAll('.work-img-inner img').forEach(img => {
+    img.addEventListener('click', () => {
+      lightboxImg.src = img.currentSrc || img.src;
+      lightboxImg.alt = img.alt || '';
+      lightbox.classList.add('open');
+      document.body.style.overflow = 'hidden'; // prevent background scroll
+    });
+  });
+
+  function closeLightbox() {
+    lightbox.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+
+  // Close via the × button
+  lightboxClose.addEventListener('click', closeLightbox);
+
+  // Close by clicking the dark backdrop (but not the image itself)
+  lightbox.addEventListener('click', (e) => {
+    if (e.target === lightbox) closeLightbox();
+  });
+
+  // Close with the Escape key
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && lightbox.classList.contains('open')) closeLightbox();
+  });
+
+  // ---- Scroll-based nav shadow ----
+  window.addEventListener('scroll', () => {
+    document.querySelector('nav').style.boxShadow =
+      window.scrollY > 10
+        ? '0 2px 30px rgba(0,0,0,0.45)'
+        : '0 2px 20px rgba(0,0,0,0.3)';
+  });
+</script>
+
+</body>
+</html>
